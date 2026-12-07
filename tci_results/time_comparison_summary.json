@@ -1,0 +1,104 @@
+{
+  "eligible_by_time": {
+    "10": 37464,
+    "15": 37464,
+    "20": 37464
+  },
+  "common_matches": 37464,
+  "train": 26224,
+  "validation": 5620,
+  "test": 5620,
+  "target": "final XP gap",
+  "models_fixed_from_15min": {
+    "TOP": "Linear",
+    "MIDDLE": "Linear",
+    "JUNGLE": "HistGradientBoosting",
+    "BOTTOM": "HistGradientBoosting"
+  },
+  "snapshot_seconds": {
+    "10": [
+      600.037,
+      600.352
+    ],
+    "15": [
+      900.103,
+      900.463
+    ],
+    "20": [
+      1200.154,
+      1200.59
+    ]
+  },
+  "paired_bootstrap": [
+    {
+      "lane": "TOP",
+      "early": 10,
+      "late": 15,
+      "mae_reduction": 156.77319759111674,
+      "ci_low": 138.8987064164294,
+      "ci_high": 175.47250963044172
+    },
+    {
+      "lane": "TOP",
+      "early": 15,
+      "late": 20,
+      "mae_reduction": 214.86501450305062,
+      "ci_low": 196.84419576848225,
+      "ci_high": 233.37650270719854
+    },
+    {
+      "lane": "MIDDLE",
+      "early": 10,
+      "late": 15,
+      "mae_reduction": 139.39350697654763,
+      "ci_low": 121.48665132141139,
+      "ci_high": 156.86836474483096
+    },
+    {
+      "lane": "MIDDLE",
+      "early": 15,
+      "late": 20,
+      "mae_reduction": 226.39177574245653,
+      "ci_low": 207.31464455208797,
+      "ci_high": 244.98740883873145
+    },
+    {
+      "lane": "JUNGLE",
+      "early": 10,
+      "late": 15,
+      "mae_reduction": 275.3552519469381,
+      "ci_low": 248.7715743039393,
+      "ci_high": 301.61544005531084
+    },
+    {
+      "lane": "JUNGLE",
+      "early": 15,
+      "late": 20,
+      "mae_reduction": 432.1908308638596,
+      "ci_low": 404.41401362029666,
+      "ci_high": 459.52885380889273
+    },
+    {
+      "lane": "BOTTOM",
+      "early": 10,
+      "late": 15,
+      "mae_reduction": 212.4910789503714,
+      "ci_low": 187.81400702742096,
+      "ci_high": 238.52442723286953
+    },
+    {
+      "lane": "BOTTOM",
+      "early": 15,
+      "late": 20,
+      "mae_reduction": 446.10706742269656,
+      "ci_low": 416.5147974369178,
+      "ci_high": 477.11818995005774
+    }
+  ],
+  "limitations": [
+    "Exploratory follow-up: test period and 15min model types were already examined in the original experiment.",
+    "Only games with all three snapshots are compared; results do not describe early-ending games.",
+    "Paired bootstrap samples matches independently and does not account for recurring players.",
+    "Later snapshots have more information and less time remaining until the target; lower error alone does not establish the best early evaluation point."
+  ]
+}

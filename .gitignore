@@ -1,0 +1,9 @@
+.idea/
+__pycache__/
+match_data/
+match_*.json
+timeline_*.json
+features.json
+puuid_challengers.txt
+tci_results/*
+!tci_results/TCI_REPORT.md
