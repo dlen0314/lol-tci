@@ -12,7 +12,7 @@
     "different_queue": 641
   },
   "minute": 20,
-  "target_policy": "gold",
+  "target_policy": "lane_composite",
   "snapshot_minutes": [
     20.002566666666667,
     20.009833333333333
@@ -36,86 +36,92 @@
   },
   "selected": {
     "TOP": {
-      "target": "gold",
+      "target": "gold_xp",
       "model": "Linear",
-      "validation_win_accuracy": 0.7263345195729537,
-      "test_win_accuracy_from_final_target": 0.7332740213523131,
+      "validation_win_accuracy": 0.7932384341637011,
+      "test_win_accuracy_from_final_target": 0.8062277580071174,
       "test_win_majority_accuracy": 0.5348754448398576,
       "target_scales": [
-        1.0
+        2977.502678162948,
+        2996.437613478237
       ],
       "test": {
-        "mae": 1389.3742749119522,
-        "rmse": 1784.573878361401,
-        "r2": 0.635201532573358
+        "mae": 1.04815275159649,
+        "rmse": 1.3092133936290626,
+        "r2": 0.5309532957179361
       },
       "test_mean": {
-        "mae": 2381.8066533872197,
-        "rmse": 2955.135663098189,
-        "r2": -0.00031962185751965855
+        "mae": 1.5677150970418405,
+        "rmse": 1.9120979877598394,
+        "r2": -0.000496326646318046
       },
       "beats_mean_test_mae": true
     },
     "MIDDLE": {
-      "target": "gold",
-      "model": "Ridge",
-      "validation_win_accuracy": 0.7642348754448398,
-      "test_win_accuracy_from_final_target": 0.7645907473309609,
+      "target": "gold_damage_takedowns",
+      "model": "HistGradientBoosting",
+      "validation_win_accuracy": 0.7905693950177936,
+      "test_win_accuracy_from_final_target": 0.796085409252669,
       "test_win_majority_accuracy": 0.5348754448398576,
       "target_scales": [
-        1.0
+        2717.141340591831,
+        10639.132445847683,
+        8.815955861621076
       ],
       "test": {
-        "mae": 1339.587027981965,
-        "rmse": 1714.0272262098113,
-        "r2": 0.5648022603161835
+        "mae": 1.2352492441635796,
+        "rmse": 1.5924692738775617,
+        "r2": 0.5971175115120044
       },
       "test_mean": {
-        "mae": 2091.977192818549,
-        "rmse": 2598.2812087316897,
-        "r2": -5.4120678625757535e-05
+        "mae": 2.025508171460603,
+        "rmse": 2.5088963711951098,
+        "r2": -0.000003947989771102556
       },
       "beats_mean_test_mae": true
     },
     "JUNGLE": {
-      "target": "gold",
+      "target": "gold_xp_takedowns",
       "model": "HistGradientBoosting",
-      "validation_win_accuracy": 0.8090747330960855,
-      "test_win_accuracy_from_final_target": 0.799644128113879,
+      "validation_win_accuracy": 0.8937722419928825,
+      "test_win_accuracy_from_final_target": 0.8932384341637011,
       "test_win_majority_accuracy": 0.5348754448398576,
       "target_scales": [
-        1.0
+        2947.7503000471756,
+        3546.807530108409,
+        9.357154329366109
       ],
       "test": {
-        "mae": 1413.8675001942645,
-        "rmse": 1838.3491285201908,
-        "r2": 0.5963194986899369
+        "mae": 1.4087071426244393,
+        "rmse": 1.7881133296948306,
+        "r2": 0.5832469873513872
       },
       "test_mean": {
-        "mae": 2351.7234531016643,
-        "rmse": 2894.1382191073985,
-        "r2": -0.000507439506066687
+        "mae": 2.3470798664561325,
+        "rmse": 2.770749310419416,
+        "r2": -0.0006521532010566045
       },
       "beats_mean_test_mae": true
     },
     "BOTTOM": {
-      "target": "gold",
+      "target": "gold_damage",
       "model": "HistGradientBoosting",
-      "validation_win_accuracy": 0.8476868327402135,
-      "test_win_accuracy_from_final_target": 0.8501779359430605,
+      "validation_win_accuracy": 0.7912811387900356,
+      "test_win_accuracy_from_final_target": 0.7921708185053381,
       "test_win_majority_accuracy": 0.5348754448398576,
       "target_scales": [
-        1.0
+        4133.248270175247,
+        13615.224229895337
       ],
       "test": {
-        "mae": 2137.879717206054,
-        "rmse": 2686.615232612779,
-        "r2": 0.551952688003255
+        "mae": 0.9139615557063704,
+        "rmse": 1.1723961108310124,
+        "r2": 0.5699173761417249
       },
       "test_mean": {
-        "mae": 3346.7062853340644,
-        "rmse": 4014.3968009860673,
-        "r2": -0.00035357001679137134
+        "mae": 1.4543453419128398,
+        "rmse": 1.7880454483527832,
+        "r2": -0.00036909263766338185
       },
       "beats_mean_test_mae": true
     }
